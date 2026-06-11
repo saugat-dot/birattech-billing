@@ -1,0 +1,123 @@
+[
+  {
+    "type": "invoice",
+    "invoiceDate": "2026-06-08",
+    "dueDate": "2026-07-11",
+    "status": "partial",
+    "vatRate": 0,
+    "discountRate": 0,
+    "paidAmount": 2000,
+    "notes": "3100 is left to be paid",
+    "terms": "Payment is due within 30 days of invoice date. Late payments may incur a 2% monthly charge.",
+    "items": [
+      {
+        "id": "fe5b7244-8be6-4971-b02c-3c124c03cb4a",
+        "description": "Website Design & Development",
+        "quantity": 1,
+        "unitPrice": 2000,
+        "total": 2000
+      },
+      {
+        "id": "dfc97c02-bfb6-45bc-8a1a-86eed16cccf3",
+        "description": " Domain Registration (.com)",
+        "quantity": 1,
+        "unitPrice": 1500,
+        "total": 1500
+      },
+      {
+        "id": "061980d0-9a35-4bf9-b700-20e63830860e",
+        "description": "Web Hosting (1 Year) ",
+        "quantity": 1,
+        "unitPrice": 1500,
+        "total": 1500
+      },
+      {
+        "id": "480af141-a218-4825-9260-b5ad0e614f04",
+        "description": "SEO-Normal",
+        "quantity": 1,
+        "unitPrice": 100,
+        "total": 100
+      }
+    ],
+    "invoiceNumber": "BT-INV-2026-002",
+    "clientId": "07c03343-4a92-48b8-be9f-1f08bc2b4099",
+    "paymentMethod": "esewa",
+    "paymentDate": "2026-06-09",
+    "id": "14a2922c-616d-4c37-8bb5-3ffecc7b732d",
+    "client": {
+      "name": "Chandra Thakur",
+      "company": "Capital Marketing & Trading Pvt. Ltd.",
+      "email": "capmar06@gmail.com",
+      "phone": "+977 9851001281",
+      "address": "kathmandu-1,kamal pokhari",
+      "city": "Kathmandu",
+      "country": "Nepal",
+      "panVat": "",
+      "id": "07c03343-4a92-48b8-be9f-1f08bc2b4099",
+      "createdAt": "2026-06-09T18:31:12.947Z"
+    },
+    "subtotal": 5100,
+    "discountAmount": 0,
+    "vatAmount": 0,
+    "grandTotal": 5100,
+    "createdAt": "2026-06-11T17:04:20.097Z",
+    "updatedAt": "2026-06-11T17:04:20.138Z"
+  },
+  {
+    "type": "invoice",
+    "invoiceDate": "2026-05-15",
+    "dueDate": "2026-05-16",
+    "status": "paid",
+    "vatRate": 0,
+    "discountRate": 10,
+    "paidAmount": 13500,
+    "notes": "",
+    "terms": "Payment is due within 30 days of invoice date. Late payments may incur a 2% monthly charge.",
+    "items": [
+      {
+        "id": "65fb4a3c-3943-448f-8eed-418713b0140b",
+        "description": "Website Design & Development",
+        "quantity": 1,
+        "unitPrice": 15000,
+        "total": 15000
+      },
+      {
+        "id": "487d4375-386f-41f9-918c-e72f7bb03965",
+        "description": "Domain(.com.np)-FREE",
+        "quantity": 1,
+        "unitPrice": 0,
+        "total": 0
+      },
+      {
+        "id": "8448e814-ef2c-450e-a2f6-9df0de6e53f9",
+        "description": "Hosting - Free",
+        "quantity": 1,
+        "unitPrice": 0,
+        "total": 0
+      }
+    ],
+    "invoiceNumber": "BT-INV-2026-001",
+    "clientId": "f288301c-fe1e-494a-99b0-226920482ce5",
+    "paymentMethod": "cash",
+    "paymentDate": "2026-05-16",
+    "id": "6f0b931e-b439-4b5e-a932-362ab5bb94d0",
+    "client": {
+      "name": "Santosh Bhagat",
+      "company": "Shubh Labh Construction Pvt Ltd",
+      "email": "santoshbhagat8555@gmail.com",
+      "phone": "9852031985",
+      "address": "Biratnagar-13 , Koshi Project",
+      "city": "Biratnagar",
+      "country": "Nepal",
+      "panVat": "------------",
+      "id": "f288301c-fe1e-494a-99b0-226920482ce5",
+      "createdAt": "2026-06-11T17:00:10.547Z"
+    },
+    "subtotal": 15000,
+    "discountAmount": 1500,
+    "vatAmount": 0,
+    "grandTotal": 13500,
+    "createdAt": "2026-06-11T17:02:38.581Z",
+    "updatedAt": "2026-06-11T17:02:38.615Z"
+  }
+]

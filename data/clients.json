@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Santosh Bhagat",
+    "company": "Shubh Labh Construction Pvt Ltd",
+    "email": "santoshbhagat8555@gmail.com",
+    "phone": "9852031985",
+    "address": "Biratnagar-13 , Koshi Project",
+    "city": "Biratnagar",
+    "country": "Nepal",
+    "panVat": "------------",
+    "id": "f288301c-fe1e-494a-99b0-226920482ce5",
+    "createdAt": "2026-06-11T17:00:10.547Z"
+  },
+  {
+    "name": "Chandra Thakur",
+    "company": "Capital Marketing & Trading Pvt. Ltd.",
+    "email": "capmar06@gmail.com",
+    "phone": "+977 9851001281",
+    "address": "kathmandu-1,kamal pokhari",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "panVat": "",
+    "id": "07c03343-4a92-48b8-be9f-1f08bc2b4099",
+    "createdAt": "2026-06-09T18:31:12.947Z"
+  }
+]

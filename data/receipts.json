@@ -1,0 +1,48 @@
+[
+  {
+    "id": "3ec192a7-8f99-4e24-9def-803f5c244bcb",
+    "receiptNumber": "BT-RCPT-2026-002",
+    "client": {
+      "name": "Santosh Bhagat",
+      "company": "Shubh Labh Construction Pvt Ltd",
+      "email": "santoshbhagat8555@gmail.com",
+      "phone": "9852031985",
+      "address": "Biratnagar-13 , Koshi Project",
+      "city": "Biratnagar",
+      "country": "Nepal",
+      "panVat": "------------",
+      "id": "f288301c-fe1e-494a-99b0-226920482ce5",
+      "createdAt": "2026-06-11T17:00:10.547Z"
+    },
+    "clientId": "f288301c-fe1e-494a-99b0-226920482ce5",
+    "receiptDate": "2026-05-16",
+    "amount": 13500,
+    "paymentMethod": "cash",
+    "description": "ALL CLEAR",
+    "notes": "",
+    "createdAt": "2026-06-11T17:11:46.925Z"
+  },
+  {
+    "id": "2947e8d4-d170-4366-ae5b-dfb5b086ff96",
+    "receiptNumber": "BT-RCPT-2026-001",
+    "client": {
+      "name": "Chandra Thakur",
+      "company": "Capital Marketing & Trading Pvt. Ltd.",
+      "email": "capmar06@gmail.com",
+      "phone": "+977 9851001281",
+      "address": "kathmandu-1,kamal pokhari",
+      "city": "Kathmandu",
+      "country": "Nepal",
+      "panVat": "",
+      "id": "07c03343-4a92-48b8-be9f-1f08bc2b4099",
+      "createdAt": "2026-06-09T18:31:12.947Z"
+    },
+    "clientId": "07c03343-4a92-48b8-be9f-1f08bc2b4099",
+    "receiptDate": "2026-06-09",
+    "amount": 2000,
+    "paymentMethod": "esewa",
+    "description": "Advanced",
+    "notes": "3100 Left to be Paid.",
+    "createdAt": "2026-06-11T17:07:13.783Z"
+  }
+]
